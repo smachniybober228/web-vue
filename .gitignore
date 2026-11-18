@@ -1,0 +1,58 @@
+# Зависимости
+node_modules/
+.pnp
+.pnp.js
+
+# Сборка (компилируется из исходников)
+dist/
+dist-ssr/
+build/
+*.local
+
+# Логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Переменные окружения
+.env
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Кэши
+.eslintcache
+.cache/
+.vite/
+.parcel-cache/
+
+# Покрытие тестами
+coverage/
+
+# Vite
+*.timestamp-*-*.mjs
+
+# Тестирование
+__screenshots__/
+/cypress/videos/
+/cypress/screenshots/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Редакторы
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
